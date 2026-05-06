@@ -18,7 +18,7 @@ CONFIG_PATH = BASE_DIR / "config.json"
 
 def load_config() -> Dict[str, Any]:
     default_config = {
-        "API_BASE": "https://cloud-api.yandex.net/v1/disk"
+        "API_BASE": ""
     }
 
     if CONFIG_PATH.exists():
